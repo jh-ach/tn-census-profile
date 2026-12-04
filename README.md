@@ -1,6 +1,6 @@
 # Tennessee Census Profile Over Time
 
-A local recreation of https://data.census.gov/profile/Tennessee?g=040XX00US47. Every headline measure is shown as a time series instead of a single value, and there's an interactive county map.
+Every headline measure is shown as a time series instead of a single value, and there's an interactive county map.
 
 ## Open it
 Double-click `index.html`. It works offline, because all the data is in `data.js`.
