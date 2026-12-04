@@ -2,8 +2,10 @@
 
 Every headline measure is shown as a time series instead of a single value, and there's an interactive county map.
 
+**Live site: https://jh-ach.github.io/tn-census-profile/**
+
 ## Open it
-Double-click `index.html`. It works offline, because all the data is in `data.js`.
+Use the live site above, or clone the repo and double-click `index.html`. It works offline, because all the data is in `data.js`.
 
 - **Map:** hover over a county to switch the whole left side (summary cards and every chart) to that county. Click a county, or pick one from the dropdown, to pin it. Use "Back to Tennessee" to return to the statewide view.
 - **Charts:** hover over a chart to see the values for each year. "Show table" lists the numbers, and "Display Sources" hides or shows the source lines.
