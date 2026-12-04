@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tennessee: Census Profile Over Time</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Census Profile <span>Over Time</span></div>
+  <div class="topbar-note">Local recreation of the Census Bureau's state profile, with each measure shown as a time series</div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="eyebrow" id="geo-kind">State</div>
+    <h1 id="geo-title">Tennessee</h1>
+    <p id="geo-blurb"></p>
+    <div class="crumbs" id="crumbs"></div>
+  </div>
+</section>
+
+<div class="summary-head">
+  <div class="crumbs-inline" id="crumbs2"></div>
+  <label class="toggle"><input type="checkbox" id="show-sources" checked> Display Sources</label>
+</div>
+<section class="summary" id="summary"></section>
+
+<nav class="tabs" id="tabs"></nav>
+
+<div class="layout">
+  <main id="sections"></main>
+  <aside class="mapcol">
+    <div class="mapcard">
+      <div class="map-head">
+        <div>
+          <div class="map-title">Tennessee Counties</div>
+          <div class="map-hint">Hover over a county to show its data on the left. Click a county to pin it.</div>
+        </div>
+        <button id="reset" class="btn" hidden>Back to Tennessee</button>
+      </div>
+      <div class="map-controls">
+        <label>Shade by
+          <select id="shade"></select>
+        </label>
+        <label>County
+          <select id="county-select"><option value="">Tennessee (statewide)</option></select>
+        </label>
+      </div>
+      <div class="map-wrap" id="map-wrap"><svg id="map" role="img" aria-label="Map of Tennessee counties"></svg></div>
+      <div class="map-legend" id="map-legend"></div>
+      <div class="map-status" id="map-status"></div>
+    </div>
+  </aside>
+</div>
+
+<footer class="foot" id="foot"></footer>
+<div class="tooltip" id="tooltip" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

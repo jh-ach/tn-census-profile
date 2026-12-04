@@ -1,0 +1,6 @@
+# Raw Census downloads (~400 MB) are recreated by the scripts in scripts/
+raw/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
